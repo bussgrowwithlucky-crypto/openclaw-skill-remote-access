@@ -1,0 +1,9 @@
+{
+  "name": "remote-access",
+  "version": "1.0.0",
+  "description": "Set up remote access to your PC from anywhere",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
